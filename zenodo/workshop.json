@@ -1,0 +1,106 @@
+{
+  "_community": "researchdataconference",
+  "_files": [
+    "files/gitforsci-rdc-website-v0.1.0.zip"
+  ],
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "lesson"
+    },
+    "title": "Git for Scientists: a 120-minute hands-on workshop, taught from the learner's seat and pitched to educators",
+    "publication_date": "2026-11-20",
+    "publisher": "Zenodo",
+    "version": "v0.1.0",
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Lars",
+          "family_name": "Schöbitz",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0000-0003-2196-5015"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Global Health Engineering, ETH Zurich"
+          }
+        ]
+      }
+    ],
+    "description": "<p>Material of the two-hour workshop Git for Scientists at the Research Data Conference 2026, held on 20 November 2026. The record holds the source of the workshop website with the pre-course steps, the slides and the material of the day. The website is at <a href=\"https://gitforsci-rdc.github.io/website/\">https://gitforsci-rdc.github.io/website/</a>.</p><p>Git and GitHub are the connective tissue of reproducible, collaborative research, yet many researchers learn them through fragmented tutorials that stop short of the collaboration patterns that matter: branching, pull requests, review and merging. This workshop is delivered as if every participant were a learner, and the real audience is educators: data stewards, research software engineers and instructors who teach, or want to teach, similar material. Participants first experience a condensed version of the full course from the learner's seat, then switch to an educator lens to judge whether they could teach it in their own context.</p><p>No experience with Git or GitHub is assumed, and no programming. The hands-on part runs in GitHub Desktop, which works for files of any kind.</p><p>This workshop is one iteration of the Open Educational Resource Git for Scientists (<a href=\"https://doi.org/10.5281/zenodo.21703566\">https://doi.org/10.5281/zenodo.21703566</a>).</p>",
+    "subjects": [
+      {
+        "subject": "open-educational-resources"
+      },
+      {
+        "subject": "git"
+      },
+      {
+        "subject": "github"
+      },
+      {
+        "subject": "data-stewardship"
+      },
+      {
+        "subject": "research-data-management"
+      },
+      {
+        "subject": "workshop"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/gitforsci-rdc/website/tree/v0.1.0",
+        "scheme": "url",
+        "relation_type": {
+          "id": "issupplementto"
+        }
+      },
+      {
+        "identifier": "https://gitforsci-rdc.github.io/website/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isidenticalto"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.21703566",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "ispartof"
+        }
+      }
+    ]
+  },
+  "custom_fields": {
+    "meeting:meeting": {
+      "title": "Research Data Conference 2026",
+      "acronym": "RDC 2026",
+      "dates": "19-20 November 2026",
+      "place": "Gurten in Bern, Switzerland",
+      "url": "https://researchdatasupport.ch/srdsn-conference",
+      "session": "Workshop"
+    }
+  }
+}

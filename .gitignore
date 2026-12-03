@@ -22,3 +22,6 @@ talk/**/2026-09-29-agentsforsci-2.jpg
 
 # Dated exports of the deck. They go out as release assets, not into git.
 export/
+
+# Files uploaded to Zenodo. They are built from the sources (see zenodo/draft.py).
+zenodo/files/

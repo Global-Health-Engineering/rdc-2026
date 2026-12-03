@@ -1,0 +1,158 @@
+{
+  "_community": "researchdataconference",
+  "_files": [
+    "files/2026-11-19-rdc-2026-talk-embedded-data-stewardship.pdf",
+    "files/2026-11-19-rdc-2026-talk-embedded-data-stewardship.html"
+  ],
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "presentation"
+    },
+    "title": "Embedded data stewardship and research intelligence: five years of practice at a research group at ETH Zurich",
+    "publication_date": "2026-11-19",
+    "publisher": "Zenodo",
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Lars",
+          "family_name": "Schöbitz",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0000-0003-2196-5015"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Global Health Engineering, ETH Zurich"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Colin",
+          "family_name": "Walder",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0006-0969-1954"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Global Health Engineering, ETH Zurich"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Adriana",
+          "family_name": "Clavijo Daza",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0000-0002-6352-9839"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Global Health Engineering, ETH Zurich"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Elizabeth",
+          "family_name": "Tilley",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0000-0002-2095-9724"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Global Health Engineering, ETH Zurich"
+          }
+        ]
+      }
+    ],
+    "description": "<p>Slides of a 10 minute talk in the session Data Stewardship of the Research Data Conference 2026, as presented on 19 November 2026, with one change: two photos that show workshop participants are left out. The record holds the slides as a PDF and as a self-contained HTML file that opens in a web browser.</p><p><strong>Abstract</strong></p><p>I joined the Global Health Engineering (GHE) group at ETH Zurich on 1 July 2021 as an Open Science Specialist, a role and job description I helped define myself. After five years of providing research data support in practice, I share what embedded data stewardship looks like at the level of a single research group, and how we use our own operational data to understand the impact of our practices.</p><p>I argue that data stewards belong inside research groups, not only in central services. Professors are increasingly overburdened by an ever-evolving world of research data and research software management, and the support they need is inherently personal: every group member brings unique skills and gaps, which require targeted coaching rather than one-size-fits-all training. Our goal at GHE is not to enforce a single stack of tools and workflows, but to drive a cultural shift toward research that is open, transparent, and conducted with rigour, with computational reproducibility at the core of the researchers’ mindset.</p><p>To make this work visible and measurable, we are building the ghedata package: an openly shared collection of the group’s operational data, including our supervision table, LinkedIn statistics, Zenodo metadata, and GitHub usage statistics. Treated together, these sources give us what we call “research intelligence” (analogous to business intelligence): actionable insights that inform strategic decisions about supervision, publishing, and Open Science investments. Alongside this, I have developed a group-level data management strategy grounded in Open Research Data, supervised five ETH Domain ORD-funded projects, and started designing metrics for the value of data stewardship services.</p><p>I will share concrete examples, lessons learned, and the trade-offs of an embedded model, and invite discussion on how research groups, central services, and funders can collaborate on measuring what data stewardship actually changes.</p>",
+    "subjects": [
+      {
+        "subject": "data stewardship"
+      },
+      {
+        "subject": "embedded support"
+      },
+      {
+        "subject": "research intelligence"
+      },
+      {
+        "subject": "Open Research Data"
+      },
+      {
+        "subject": "impact measurement"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/Global-Health-Engineering/rdc-2026/tree/v1.0.2",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isderivedfrom"
+        }
+      },
+      {
+        "identifier": "https://ghe-open.ch/slides/rdc-2026.html",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isvariantformof"
+        }
+      },
+      {
+        "identifier": "https://github.com/Global-Health-Engineering/ghedata",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "version": "v1.0.2"
+  },
+  "custom_fields": {
+    "meeting:meeting": {
+      "title": "Research Data Conference 2026",
+      "acronym": "RDC 2026",
+      "dates": "19-20 November 2026",
+      "place": "Gurten in Bern, Switzerland",
+      "url": "https://researchdatasupport.ch/srdsn-conference",
+      "session": "Data Stewardship"
+    }
+  }
+}
